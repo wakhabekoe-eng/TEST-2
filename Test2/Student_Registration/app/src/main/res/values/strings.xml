@@ -1,0 +1,26 @@
+<resources>
+    <string name="app_name">Student Registration</string>
+    <string name="school_name">Skriptie Academy</string>
+    <string name="school_motto">\"Educating the future generation\"</string>
+    <string name="school_logo_desc">School Logo</string>
+    <string name="form_title">Student Registration Form</string>
+
+    <!-- Form Labels -->
+    <string name="label_student_name">Student Name</string>
+    <string name="label_age">Age</string>
+    <string name="label_class_level">Class Level</string>
+    <string name="label_parent_contact">Parent Contact Number</string>
+
+    <!-- Form Hints -->
+    <string name="hint_student_name">Enter student\'s full name</string>
+    <string name="hint_age">Enter student\'s age</string>
+    <string name="hint_class_level">e.g. Primary 3</string>
+    <string name="hint_parent_contact">e.g. 0712345678</string>
+
+    <!-- Buttons -->
+    <string name="btn_submit">Submit Registration</string>
+
+    <!-- Messages -->
+    <string name="msg_registration_success">Registration Successful!</string>
+    <string name="msg_fill_all_fields">Please fill in all fields</string>
+</resources>
